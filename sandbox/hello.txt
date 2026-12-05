@@ -1,1 +1,1 @@
-Welcome to the TaskFlow Git lab
+Welcome to the TaskFlow API and Git lab
