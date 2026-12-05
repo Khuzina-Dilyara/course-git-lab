@@ -19,5 +19,3 @@ Hotfix исправляет опечатку в sandbox/hello.txt. Два сли
 |/
 * a81aca8 (origin/main, origin/develop) chore: initialize Git Flow lab
 ~~~
-
-Для подготовки и проверок использован Codex.
